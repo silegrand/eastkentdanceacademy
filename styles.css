@@ -33,14 +33,77 @@ a:focus-visible, button:focus-visible { outline: 3px solid #9AA6B8; outline-offs
 .t thead th { background: #0B1730; color: #FFFFFF; }
 .t tbody tr:last-child td, .t tbody tr:last-child th { border-bottom: 0; }
 
+/* Mobile menu button (hidden on wide screens) */
+.menu-btn {
+  display: none;
+  align-items: center; justify-content: center;
+  width: 48px; height: 48px;
+  background: transparent; color: #FFFFFF;
+  border: 1px solid #3A4A6B; border-radius: 50%;
+  cursor: pointer; padding: 0;
+}
+.menu-btn .m-close { display: none; }
+header.nav-open .menu-btn .m-open { display: none; }
+header.nav-open .menu-btn .m-close { display: inline; }
+
+/* Tablets and phones: collapse the menu */
+@media (max-width: 860px) {
+  .menu-btn { display: inline-flex; }
+  .site-nav, .site-cta { display: none !important; }
+  header.nav-open .site-nav {
+    display: flex !important;
+    flex-direction: column;
+    flex-basis: 100%;
+    gap: 0 !important;
+    font-size: 18px !important;
+    border-top: 1px solid #24345A;
+  }
+  header.nav-open .site-nav a {
+    padding: 16px 0 !important;
+    border-bottom: 1px solid #24345A !important;
+    color: #FFFFFF;
+  }
+  header.nav-open .site-cta {
+    display: block !important;
+    flex-basis: 100%;
+    text-align: center;
+    padding: 16px 24px !important;
+    font-size: 16px !important;
+  }
+  /* Keep the logo and button on one line */
+  header > .wrap:first-child { gap: 12px !important; }
+  header .wrap > a:first-child { flex: 1 1 0; min-width: 0; gap: 10px !important; }
+  header .wrap > a:first-child span { font-size: 20px !important; line-height: 1.1; }
+  header .wrap > a:first-child img { width: 48px !important; height: 48px !important; }
+}
+
 /* Phones */
 @media (max-width: 640px) {
-  header > div, section, section > div, footer > div {
-    padding-left: 20px !important;
-    padding-right: 20px !important;
-  }
-  [style*="left: -36px"] { left: 12px !important; }
+  /* Even side margins: page bands go edge to edge, content sits 20px in */
+  .page > header, .page > section, .page > footer { padding-left: 0 !important; padding-right: 0 !important; }
+  .page .wrap, .page > .wrap { padding-left: 20px !important; padding-right: 20px !important; }
+  .page > section.inset { padding-left: 16px !important; padding-right: 16px !important; }
+  .card-pad { padding: 32px 22px !important; }
+
+  /* Tighter vertical rhythm */
+  [style*="padding: 120px"] { padding-top: 72px !important; padding-bottom: 72px !important; }
+  [style*="padding: 100px"] { padding-top: 64px !important; padding-bottom: 64px !important; }
+  [style*="margin-bottom: 56px"] { margin-bottom: 36px !important; }
+
+  /* Hero badge sits inside the photo */
+  [style*="left: -36px"] { left: 12px !important; right: 12px; bottom: 12px !important; padding: 14px 16px !important; }
+  [style*="left: -36px"] img { width: 48px !important; height: 48px !important; }
+  [style*="left: -36px"] > div > div:first-child { font-size: 28px !important; }
+
   [style*="border-radius: 40px"] { border-radius: 28px !important; }
   .t { font-size: 14px !important; }
   .t th, .t td { padding: 14px 12px !important; }
+
+  /* Timetable rows: time on its own line */
+  [style*="width: 150px"] { width: auto !important; font-size: 34px !important; }
+}
+
+/* Small phones */
+@media (max-width: 400px) {
+  header .wrap > a:first-child span { font-size: 18px !important; }
 }
