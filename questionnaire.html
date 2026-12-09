@@ -1,0 +1,287 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Website questionnaire | East Kent Dance Academy</title>
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<style>
+.q-wrap{max-width:860px;margin:0 auto;padding:0 24px}
+.q-section{background:#FFFFFF;border:1px solid #E1E5EB;border-radius:28px;padding:40px;margin:0 0 28px}
+.q-section h2{margin:0 0 6px;font-family:'Instrument Serif',serif;font-weight:400;font-size:40px;line-height:1.05}
+.q-section .q-intro{margin:0 0 28px;color:#4A5872;font-size:16px;line-height:1.6}
+.q-step{font-size:12px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:#5B6B85;margin:0 0 10px}
+.q-field{margin:0 0 28px;border:0;padding:0;min-width:0}
+.q-field:last-child{margin-bottom:0}
+.q-label,.q-field legend{display:block;font-weight:700;font-size:16px;line-height:1.45;margin:0 0 6px;padding:0}
+.q-help{display:block;font-size:14px;color:#5B6B85;line-height:1.5;margin:0 0 12px}
+.q-quote{background:#F6F7F9;border-left:0;border-radius:16px;padding:16px 18px;font-size:15px;line-height:1.6;color:#24345A;margin:0 0 12px}
+input[type=text],input[type=email],input[type=tel],input[type=url],textarea{width:100%;font:inherit;font-size:16px;color:#0B1730;background:#F6F7F9;border:1px solid #C9D0DB;border-radius:14px;padding:14px 16px}
+textarea{min-height:110px;resize:vertical;line-height:1.5}
+input:focus,textarea:focus{outline:3px solid #9AA6B8;outline-offset:1px;background:#FFFFFF}
+.q-options{display:flex;flex-wrap:wrap;gap:10px}
+.q-opt{position:relative}
+.q-opt input{position:absolute;opacity:0;width:1px;height:1px}
+.q-opt span{display:flex;align-items:center;gap:10px;min-height:44px;padding:10px 18px;border:1px solid #C9D0DB;border-radius:999px;font-size:15px;font-weight:600;cursor:pointer;background:#FFFFFF}
+.q-opt input:checked+span{background:#0B1730;border-color:#0B1730;color:#FFFFFF}
+.q-opt input:focus-visible+span{outline:3px solid #9AA6B8;outline-offset:2px}
+.q-dot{width:22px;height:22px;border-radius:50%;border:1px solid rgba(0,0,0,.15);flex:none}
+.q-scale span{width:52px;justify-content:center;padding:10px 0}
+.q-other{margin-top:10px}
+.q-bar{position:sticky;top:0;z-index:5;background:#0B1730;color:#C9D0DB;font-size:13px;font-weight:600}
+.q-bar-in{max-width:860px;margin:0 auto;padding:12px 24px;display:flex;align-items:center;gap:16px}
+.q-track{flex:1;height:6px;background:#24345A;border-radius:99px;overflow:hidden}
+.q-fill{height:100%;width:0;background:#C9D0DB;transition:width .3s}
+.q-btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:14px 26px;border-radius:999px;font:inherit;font-weight:700;font-size:15px;cursor:pointer;border:0}
+.q-btn-dark{background:#0B1730;color:#FFFFFF}
+.q-btn-light{background:#FFFFFF;color:#0B1730;border:1px solid #0B1730}
+.q-done{display:none}
+.q-done.show{display:block}
+.q-note{font-size:14px;color:#5B6B85;line-height:1.6}
+@media (max-width:640px){.q-section{padding:28px 22px;border-radius:22px}.q-section h2{font-size:32px}}
+</style>
+</head>
+<body>
+
+<header style="background: #0B1730; color: #FFFFFF">
+<div class="q-wrap" style="padding-top: 28px; padding-bottom: 64px">
+<div style="display: flex; align-items: center; gap: 14px; margin-bottom: 48px">
+<img src="ekda-logo.png" alt="East Kent Dance Academy logo" style="width: 56px; height: 56px">
+<span style="font-family: 'Instrument Serif', serif; font-size: 24px">East Kent Dance Academy</span>
+</div>
+<p style="margin: 0 0 18px; font-size: 13px; font-weight: 600; letter-spacing: 0.22em; text-transform: uppercase; color: #9AA6B8">New website · your input</p>
+<h1 style="margin: 0; font-family: 'Instrument Serif', serif; font-weight: 400; font-size: clamp(48px, 8vw, 84px); line-height: 0.95">Help shape the <em style="color: #C9D0DB">new website.</em></h1>
+<p style="margin: 24px 0 0; font-size: 18px; line-height: 1.6; color: #C9D0DB">Hi Nikki. A new website for the academy is being built and your views matter. It takes about 15 minutes. Skip anything you're not sure about, and your answers are kept on this device as you go, so you can come back later.</p>
+<div style="margin-top: 32px; display: flex; flex-wrap: wrap; gap: 12px">
+<a class="q-btn" href="index.html" target="_blank" rel="noopener" style="background: #FFFFFF; color: #0B1730">Look at the website first ↗</a>
+<a class="q-btn" href="#start" style="border: 1px solid #5B6B85; color: #FFFFFF">Start the questions</a>
+</div>
+</div>
+</header>
+
+<div class="q-bar" aria-hidden="true"><div class="q-bar-in"><span id="q-count">0 answered</span><div class="q-track"><div class="q-fill" id="q-fill"></div></div></div></div>
+
+<main id="start" style="padding: 48px 0 80px">
+<div class="q-wrap">
+<form id="q-form" novalidate></form>
+
+<div class="q-section" id="q-finish">
+<p class="q-step">Finish</p>
+<h2>Save and send</h2>
+<p class="q-intro">When you're happy with your answers, save a copy to your phone or computer, then send them to Simon by email.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 12px">
+<button type="button" class="q-btn q-btn-dark" id="q-save">1 · Save my answers</button>
+<button type="button" class="q-btn q-btn-dark" id="q-email">2 · Email to Simon</button>
+<button type="button" class="q-btn q-btn-light" id="q-copy">Copy answers</button>
+</div>
+<p class="q-note" id="q-status" role="status" style="margin: 18px 0 0"></p>
+<p class="q-note" style="margin: 18px 0 0">The email opens in your own email app, addressed to simongeorgelegrand@gmail.com with your answers filled in. If anything goes missing, attach the file you saved in step 1. If your email app doesn't open, tap Copy answers and paste them into an email instead.</p>
+</div>
+</div>
+</main>
+
+<script>
+(function () {
+  var EMAIL = 'simongeorgelegrand@gmail.com';
+  var STORE = 'ekda-questionnaire-nikki';
+
+  // ---- Questions ----
+  var S = [
+    { id: 'you', title: 'About you', intro: 'So Simon knows how to get back to you.', q: [
+      { id: 'name', type: 'text', label: 'Your name', value: 'Nikki Purcell' },
+      { id: 'contact', type: 'text', label: 'Best email or phone number to reach you' },
+      { id: 'contact_when', type: 'radio', label: 'Best way to follow up', options: ['Phone call', 'Text or WhatsApp', 'Email', 'Meet in person'] }
+    ]},
+    { id: 'first', title: 'First impressions', intro: 'Please look through the website before answering. Open it with the button at the top, then come back here.', q: [
+      { id: 'overall', type: 'scale', label: 'Overall, how much do you like the new website?', help: '1 is not at all, 5 is love it.' },
+      { id: 'words', type: 'text', label: 'Three words that describe how it feels to you' },
+      { id: 'love', type: 'textarea', label: 'What do you like most?' },
+      { id: 'dislike', type: 'textarea', label: "What doesn't feel right for the academy?" },
+      { id: 'pages_seen', type: 'check', label: 'Which pages did you look at?', options: ['Home', 'Classes', 'Your journey', 'Technique', 'Teachers'] },
+      { id: 'confusing', type: 'textarea', label: 'Was anything confusing, wrong or hard to find?' }
+    ]},
+    { id: 'design', title: 'Design and colours', intro: 'The design is based on the academy logo: navy, silver and white, with an elegant serif heading font.', q: [
+      { id: 'colours', type: 'radio', label: 'How do you feel about the navy and silver colours?', options: ['Keep them as they are', 'Keep them but add one accent colour', 'Make it warmer', 'Make it brighter', 'Change them completely'], other: true },
+      { id: 'accent', type: 'swatch', label: 'If we add an accent colour, which would suit the academy best?', options: [['None, keep navy and silver', '#C9D0DB'], ['Gold', '#C9A54A'], ['Deep red', '#9E1B32'], ['Royal blue', '#1F4FD1'], ['Rose pink', '#D9718C'], ['Emerald', '#1E7A5A']] },
+      { id: 'feel', type: 'check', label: 'Which words should the website feel like? Pick up to four.', options: ['Elegant', 'Prestigious', 'Friendly', 'Fun', 'Energetic', 'Family', 'Competitive', 'Modern', 'Traditional', 'Welcoming to beginners'] },
+      { id: 'fonts', type: 'radio', label: 'The large headings use an elegant serif style. Is that right?', options: ['Just right', 'Too formal', 'Not bold enough', 'Not sure'] },
+      { id: 'photos_style', type: 'radio', label: 'What kind of photos should lead the website?', options: ['Competition photos', 'Classes and everyday lessons', 'Teachers dancing', 'A mix of all of these'] },
+      { id: 'design_other', type: 'textarea', label: 'Anything else about the look you would change?' }
+    ]},
+    { id: 'profile', title: 'Your profile', intro: 'This is what the Teachers page currently says about you.', q: [
+      { id: 'bio_check', type: 'textarea', label: 'Is your profile correct? Please correct or add anything.', quote: 'Nikki has been part of the academy since the age of nine. She has passed most of her amateur exams in Latin American and freestyle, and has danced at Blackpool, winning trophies in freestyle and rock\'n\'roll. She holds a Fellow teaching award in freestyle and an Associate in Latin American, and is known for her upbeat energy with children and adults alike.' },
+      { id: 'quals', type: 'textarea', label: 'Your full teaching qualifications, with the society for each (IDTA, ISTD, NATD, UKA)' },
+      { id: 'results', type: 'textarea', label: 'Competition results or achievements you are proud of', help: 'For example titles, finals, Blackpool placings, or students you have coached.' },
+      { id: 'teaching_since', type: 'text', label: 'Which year did you start teaching?' },
+      { id: 'portrait', type: 'radio', label: 'Can you supply a good photo of yourself for the Teachers page?', options: ['Yes, I have one', 'I would need one taken', 'I would rather not have a photo'] }
+    ]},
+    { id: 'private', title: 'Private lessons', intro: 'The Classes page now shows private lessons with you as well as Alan.', q: [
+      { id: 'private_offer', type: 'check', label: 'What do you offer in private lessons?', options: ['Latin American', 'Ballroom', 'Freestyle', "Rock'n'Roll", 'Juniors', 'Adult beginners', 'Medal test preparation', 'Competition coaching', 'Wedding first dance'] },
+      { id: 'phone_public', type: 'radio', label: 'Can your phone number appear on the website?', options: ['Yes', 'No, book through Alan instead', 'Use a different number'] },
+      { id: 'phone', type: 'text', label: 'If yes, which number should be shown?' },
+      { id: 'private_where', type: 'textarea', label: 'Where and when do you teach private lessons?' },
+      { id: 'private_price', type: 'text', label: 'Price for a private lesson, and how long it lasts' }
+    ]},
+    { id: 'content', title: 'Classes and content', intro: 'Help make sure the details are right.', q: [
+      { id: 'timetable', type: 'textarea', label: 'Is the timetable correct? Tuesdays at Swalecliffe for adults, Thursdays at Hernhill for juniors.', help: 'Note any changes to days, times, levels or venues.' },
+      { id: 'saturday', type: 'textarea', label: 'Are there any Saturday classes? If so, when, where and for whom?' },
+      { id: 'prices', type: 'textarea', label: 'Class prices, and any discounts, block bookings or first class offers' },
+      { id: 'mel', type: 'textarea', label: "Anything to add to Mel's profile? For example results, specialisms or qualifications." },
+      { id: 'testimonials', type: 'textarea', label: 'Who could give a short quote about the academy? Students or parents.' },
+      { id: 'events', type: 'textarea', label: 'Regular events to mention, for example shows, medal test days, competitions or socials' },
+      { id: 'missing', type: 'textarea', label: 'Is anything important about the academy missing from the website?' }
+    ]},
+    { id: 'safe', title: 'Safeguarding', intro: 'Parents look for this on any website for children\'s classes. It will go on its own page.', q: [
+      { id: 'safe_have', type: 'check', label: 'Which of these does the academy have?', options: ['DBS checks for all teachers', 'A written safeguarding policy', 'A named safeguarding lead', 'A photo consent form for parents', 'First aid trained teachers', 'Public liability insurance', 'Not sure'] },
+      { id: 'safe_lead', type: 'text', label: 'Who is the safeguarding lead?' },
+      { id: 'safe_notes', type: 'textarea', label: 'Anything else about safeguarding we should know?' }
+    ]},
+    { id: 'images', title: 'Photos, videos and logo', intro: 'Good photos make the biggest difference to how the website looks.', q: [
+      { id: 'img_have', type: 'check', label: 'What photos or videos are available?', options: ['Competition photos', 'Class photos', 'Teacher portraits', 'Show or performance photos', 'Videos', 'Old photos from the academy\'s history', 'Not many'] },
+      { id: 'img_where', type: 'textarea', label: 'Where are they kept, and who has them?', help: 'For example your phone, Facebook, Google Photos, or a photographer.' },
+      { id: 'img_link', type: 'url', label: 'If they are in a shared folder, paste the link here' },
+      { id: 'img_consent', type: 'radio', label: 'Do parents give written consent for photos of their children to be used online?', options: ['Yes, for everyone', 'For some', 'No', 'Not sure'] },
+      { id: 'hero_consent', type: 'radio', label: 'The home page currently shows a photo of two junior Latin dancers in blue and red. Do we have consent to use it?', options: ['Yes', 'I will check', 'No, please remove it', 'Not sure'] },
+      { id: 'photographer', type: 'textarea', label: 'Who took the competition photos? Do we have permission to use them?' },
+      { id: 'logo', type: 'radio', label: 'Is the original logo file available? The website currently uses a screenshot.', options: ['Yes, I can send it', 'The designer has it', 'Not sure'], other: true }
+    ]},
+    { id: 'ideas', title: 'Ideas', intro: 'What would make the website more useful for students and parents?', q: [
+      { id: 'features', type: 'check', label: 'Which would you like on the website?', options: ['Online booking', 'Online payment', 'Events calendar', 'Photo gallery', 'Technique videos', 'Competition results', 'Newsletter sign up', 'Instagram or Facebook feed', 'FAQ for parents', 'Shoes and dancewear guide', 'Contact form'] },
+      { id: 'technique', type: 'textarea', label: 'Which technique topics should the Technique library cover?', help: 'For example Samba bounce, Jive kicks, Paso Doble shaping, posture for juniors.' },
+      { id: 'sites', type: 'textarea', label: 'Any dance school websites you admire? Paste links or names.' },
+      { id: 'social', type: 'textarea', label: 'Links to the academy\'s Facebook, Instagram, YouTube or TikTok' },
+      { id: 'ideas_other', type: 'textarea', label: 'Any other ideas or wishes?' }
+    ]}
+  ];
+
+  // ---- Render ----
+  var form = document.getElementById('q-form');
+  var total = 0;
+  function el(tag, attrs, html) { var e = document.createElement(tag); for (var k in (attrs || {})) e.setAttribute(k, attrs[k]); if (html != null) e.innerHTML = html; return e; }
+  function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+
+  S.forEach(function (sec, si) {
+    var box = el('div', { class: 'q-section', id: 'sec-' + sec.id });
+    box.appendChild(el('p', { class: 'q-step' }, 'Part ' + (si + 1) + ' of ' + S.length));
+    box.appendChild(el('h2', null, esc(sec.title)));
+    box.appendChild(el('p', { class: 'q-intro' }, esc(sec.intro)));
+    sec.q.forEach(function (q) {
+      total++;
+      var name = sec.id + '.' + q.id;
+      var multi = ['radio', 'check', 'scale', 'swatch'].indexOf(q.type) > -1;
+      var f = el(multi ? 'fieldset' : 'div', { class: 'q-field' });
+      if (multi) f.appendChild(el('legend', null, esc(q.label)));
+      else f.appendChild(el('label', { class: 'q-label', for: name }, esc(q.label)));
+      if (q.help) f.appendChild(el('span', { class: 'q-help' }, esc(q.help)));
+      if (q.quote) f.appendChild(el('div', { class: 'q-quote' }, esc(q.quote)));
+      if (!multi) {
+        var inp = q.type === 'textarea' ? el('textarea', { id: name, name: name }) : el('input', { id: name, name: name, type: q.type === 'url' ? 'url' : 'text' });
+        if (q.value) inp.value = q.value;
+        f.appendChild(inp);
+      } else {
+        var wrap = el('div', { class: 'q-options' + (q.type === 'scale' ? ' q-scale' : '') });
+        var opts = q.type === 'scale' ? ['1', '2', '3', '4', '5'] : q.options;
+        opts.forEach(function (o) {
+          var label = Array.isArray(o) ? o[0] : o;
+          var lab = el('label', { class: 'q-opt' });
+          var i = el('input', { type: q.type === 'check' ? 'checkbox' : 'radio', name: name, value: label });
+          var span = el('span');
+          if (q.type === 'swatch') span.appendChild(el('i', { class: 'q-dot', style: 'background:' + o[1] }));
+          span.appendChild(document.createTextNode(label));
+          lab.appendChild(i); lab.appendChild(span); wrap.appendChild(lab);
+        });
+        f.appendChild(wrap);
+        if (q.other) {
+          var oi = el('input', { type: 'text', name: name + '.other', class: 'q-other', 'aria-label': 'Other, please say' });
+          oi.placeholder = 'Other, please say';
+          f.appendChild(oi);
+        }
+      }
+      box.appendChild(f);
+    });
+    form.appendChild(box);
+  });
+
+  // ---- Collect answers ----
+  function collect() {
+    var out = [];
+    S.forEach(function (sec) {
+      var items = [];
+      sec.q.forEach(function (q) {
+        var name = sec.id + '.' + q.id, val = '';
+        var nodes = form.querySelectorAll('[name="' + name + '"]');
+        if (nodes.length && (nodes[0].type === 'radio' || nodes[0].type === 'checkbox')) {
+          val = Array.prototype.filter.call(nodes, function (n) { return n.checked; }).map(function (n) { return n.value; }).join(', ');
+        } else if (nodes.length) { val = nodes[0].value.trim(); }
+        var other = form.querySelector('[name="' + name + '.other"]');
+        if (other && other.value.trim()) val = (val ? val + '; ' : '') + 'Other: ' + other.value.trim();
+        items.push({ name: name, label: q.label, value: val });
+      });
+      out.push({ title: sec.title, items: items });
+    });
+    return out;
+  }
+  function asText() {
+    var lines = ['EAST KENT DANCE ACADEMY · WEBSITE QUESTIONNAIRE', 'Completed: ' + new Date().toLocaleString('en-GB'), ''];
+    collect().forEach(function (sec, i) {
+      lines.push('== ' + (i + 1) + '. ' + sec.title.toUpperCase() + ' ==', '');
+      sec.items.forEach(function (it) { lines.push(it.label, '> ' + (it.value || '(no answer)'), ''); });
+    });
+    return lines.join('\n');
+  }
+
+  // ---- Progress and autosave ----
+  function update() {
+    var answered = 0, data = {};
+    collect().forEach(function (sec) { sec.items.forEach(function (it) { if (it.value && it.name !== 'you.name') answered++; }); });
+    form.querySelectorAll('input, textarea').forEach(function (n) {
+      if (n.type === 'radio' || n.type === 'checkbox') { if (n.checked) (data[n.name] = data[n.name] || []).push(n.value); }
+      else data[n.name] = n.value;
+    });
+    try { localStorage.setItem(STORE, JSON.stringify(data)); } catch (e) {}
+    document.getElementById('q-count').textContent = answered + ' of ' + (total - 1) + ' answered';
+    document.getElementById('q-fill').style.width = Math.round(answered / (total - 1) * 100) + '%';
+  }
+  try {
+    var saved = JSON.parse(localStorage.getItem(STORE) || '{}');
+    form.querySelectorAll('input, textarea').forEach(function (n) {
+      if (!(n.name in saved)) return;
+      if (n.type === 'radio' || n.type === 'checkbox') n.checked = saved[n.name].indexOf(n.value) > -1;
+      else n.value = saved[n.name];
+    });
+  } catch (e) {}
+  form.addEventListener('input', update);
+  form.addEventListener('change', update);
+  update();
+
+  // ---- Save, email, copy ----
+  var status = document.getElementById('q-status');
+  document.getElementById('q-save').addEventListener('click', function () {
+    var blob = new Blob([asText()], { type: 'text/plain;charset=utf-8' });
+    var a = document.createElement('a');
+    a.href = URL.createObjectURL(blob);
+    a.download = 'EKDA-website-questionnaire-Nikki.txt';
+    document.body.appendChild(a); a.click(); a.remove();
+    setTimeout(function () { URL.revokeObjectURL(a.href); }, 2000);
+    status.textContent = 'Saved as EKDA-website-questionnaire-Nikki.txt. Now tap Email to Simon.';
+  });
+  document.getElementById('q-email').addEventListener('click', function () {
+    var body = 'Hi Simon,\n\nHere are my answers to the website questionnaire. I have also saved a copy as a file.\n\n' + asText();
+    window.location.href = 'mailto:' + EMAIL + '?subject=' + encodeURIComponent('EKDA website questionnaire: Nikki') + '&body=' + encodeURIComponent(body);
+    status.textContent = 'Your email app should now be open. Check the answers are in the message, attach the saved file if not, then press send.';
+  });
+  document.getElementById('q-copy').addEventListener('click', function () {
+    var t = asText();
+    function done() { status.textContent = 'Answers copied. Paste them into an email to ' + EMAIL + '.'; }
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(t).then(done, fallback); else fallback();
+    function fallback() { var ta = document.createElement('textarea'); ta.value = t; document.body.appendChild(ta); ta.select(); try { document.execCommand('copy'); done(); } catch (e) { status.textContent = 'Copy did not work. Please use Save my answers and attach the file.'; } ta.remove(); }
+  });
+})();
+</script>
+</body>
+</html>
